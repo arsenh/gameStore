@@ -1,0 +1,30 @@
+### Get all games
+GET http://localhost:5236/games
+
+### Get game by Id
+GET http://localhost:5236/games/1
+
+### Create new game
+POST http://localhost:5236/games
+Content-Type: application/json
+
+{
+  "name": "Hades II",
+  "genre": "Roguelike",
+  "price": 49.99,
+  "releaseDate": "2024-05-06"
+}
+
+### Update the game
+PUT http://localhost:5236/games/4
+Content-Type: application/json
+
+{
+  "name": "Hades III",
+  "genre": "Roguelike",
+  "price": 0.99,
+  "releaseDate": "2030-05-06"
+}
+
+### Delete the game
+DELETE http://localhost:5236/games/1
